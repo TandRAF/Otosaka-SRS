@@ -24,7 +24,6 @@ export default function BottomNav() {
       >
         <Pressable
           onPress={() => {
-            // TODO: open add-deck screen
           }}
           className="w-16 h-16 rounded-full bg-white items-center justify-center active:opacity-80"
         >

@@ -59,7 +59,7 @@ export default function WeekCalendar({ selected, onSelect }: Props) {
               {DAY_LETTERS[date.getDay()]}
             </Text>
             <Text
-              className={`text-md font-bold mt-1.5 ${
+              className={`text-[18px] font-bold mt-1.5 ${
                 isSelected ? "text-calendar-ink" : "text-white"
               }`}
             >

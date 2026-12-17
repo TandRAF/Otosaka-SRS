@@ -1,10 +1,12 @@
 import CreateIcon from "../assets/icons/create.svg";
 import ProfileIcon from "../assets/icons/profile.svg";
 import DecksIcon from "../assets/icons/decks.svg";
+import CheckIcon from "../assets/icons/check.svg";
 const ICONS = {
   create: CreateIcon,
   profile: ProfileIcon,
   decks: DecksIcon,
+  check :CheckIcon
 } as const;
 
 type IconName = keyof typeof ICONS;
